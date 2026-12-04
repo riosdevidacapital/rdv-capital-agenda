@@ -218,10 +218,10 @@ function updateParticipants(days){
   participantMonth=selectedMonth;participantGroups=groupParticipants(days);
   refreshParticipantMatches();
 }
-function showParticipant(){
+function showParticipant(key=participantPicker.value){
   clearTimeout(closeParticipantTimer);
   copyFeedback.textContent='';copyFallback.hidden=true;participantText='';participantActivities.replaceChildren();
-  const group=participantGroups.get(participantPicker.value);participantResult.hidden=!group;
+  const group=participantGroups.get(key);participantResult.hidden=!group;
   copyActivities.hidden=!group||!group.activities.length;
   if(!group)return;
   const month=monthNames.get(selectedMonth);
@@ -236,6 +236,7 @@ const participantSuggestions=document.getElementById('participant-suggestions');
 function refreshParticipantMatches(){
   const query=normalizedName(participantSearch.value);
   const selected=participantPicker.value;
+  participantPicker.disabled=false;
   participantPicker.replaceChildren(el('option','','Elegí tu nombre'));participantPicker.options[0].value='';
   participantSuggestions.replaceChildren();
   const tokens=value=>normalizedName(value).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
@@ -248,7 +249,7 @@ function refreshParticipantMatches(){
     const option=el('option','',group.name);option.value=key;participantPicker.append(option);
     if(query){
       const button=el('button','',group.name);button.type='button';button.style.cssText='text-align:left;padding:8px 12px;border:1px solid #aaa;border-radius:8px;font:inherit;cursor:pointer';
-      button.addEventListener('click',()=>{participantSearch.value=group.name;refreshParticipantMatches();participantSearch.blur()});
+      button.addEventListener('click',()=>{participantSearch.value=group.name;participantPicker.value=key;showParticipant(key);participantSuggestions.replaceChildren();participantSearch.blur();participantResult.scrollIntoView({behavior:'smooth',block:'nearest'})});
       participantSuggestions.append(button);
     }
   }
@@ -256,7 +257,7 @@ function refreshParticipantMatches(){
   else if(query&&matches.some(([key])=>key===query))participantPicker.value=query;
   else if(query&&matches.length===0)participantSuggestions.append(el('p','','No se encontraron participantes.'));
   else participantPicker.value='';
-  showParticipant();
+  showParticipant(query&&matches.length===1?matches[0][0]:participantPicker.value);
 }
 function updateParticipantsForSearchReset(){refreshParticipantMatches()}
 participantSearch.addEventListener('input',refreshParticipantMatches);
