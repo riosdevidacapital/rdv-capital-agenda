@@ -207,9 +207,10 @@ function resetParticipants(label){
 function activityLine(activity){return new Intl.DateTimeFormat('es-AR',{weekday:'long',day:'numeric',month:'numeric',year:'numeric'}).format(new Date(activity.date+'T12:00:00'))+' — '+activity.role+((activity.marriage||activity.sharedAssignment)?' ('+(activity.marriage||activity.sharedAssignment)+')':'')}
 function updateParticipants(days){
   const selected=participantMonth===selectedMonth?participantPicker.value:'';
-  participantMonth=selectedMonth;participantGroups=groupParticipants(days);participantSearch.value='';
+  if(participantMonth!==selectedMonth)participantSearch.value='';
+  participantMonth=selectedMonth;participantGroups=groupParticipants(days);
   participantPicker.replaceChildren(el('option','',participantGroups.size?'Elegí tu nombre':'Sin participantes asignados este mes'));participantPicker.options[0].value='';
-  for(const [key,group] of participantGroups){const option=el('option','',group.name);option.value=key;participantPicker.append(option)}
+  for(const [key,group] of participantGroups){if(!normalizedName(participantSearch.value).split(' ').every(word=>key.includes(word)))continue;const option=el('option','',group.name);option.value=key;participantPicker.append(option)}
   participantPicker.disabled=!participantGroups.size;
   if(participantGroups.has(selected))participantPicker.value=selected;
   showParticipant();
@@ -323,6 +324,7 @@ function navigateMonth(delta){const i=allowed.indexOf(selectedMonth)+delta;if(i>
 prevMonth.addEventListener('click',()=>navigateMonth(-1));nextMonth.addEventListener('click',()=>navigateMonth(1));
 updateMonthNav();
 load();
-// Mientras la web permanezca abierta, vuelve a leer los datos cada 10 minutos.
-setInterval(load, 10 * 60 * 1000);
+// Actualización automática desde Sheets y al regresar a la página.
+setInterval(()=>{if(!document.hidden)load(false)}, 60 * 1000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)load(false)});
 </script></body></html>
