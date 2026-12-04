@@ -229,10 +229,15 @@ function refreshParticipantMatches(){
   const selected=participantPicker.value;
   participantPicker.replaceChildren(el('option','','Elegí tu nombre'));participantPicker.options[0].value='';
   participantSuggestions.replaceChildren();
-  const matches=[...participantGroups].filter(([key])=>!query||key.startsWith(query)||key.split(' ').some(word=>word.startsWith(query)));
+  const tokens=value=>normalizedName(value).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+  const terms=tokens(query);
+  const matches=[...participantGroups].filter(([key,group])=>{
+    const words=tokens(group.name);
+    return terms.every(term=>words.some(word=>word.startsWith(term)));
+  });
   for(const [key,group] of matches){
     const option=el('option','',group.name);option.value=key;participantPicker.append(option);
-    if(query&&matches.length>1){
+    if(query){
       const button=el('button','',group.name);button.type='button';button.style.cssText='text-align:left;padding:8px 12px;border:1px solid #aaa;border-radius:8px;font:inherit;cursor:pointer';
       button.addEventListener('click',()=>{participantSearch.value=group.name;refreshParticipantMatches();participantSearch.blur()});
       participantSuggestions.append(button);
