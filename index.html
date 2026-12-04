@@ -147,8 +147,14 @@ const participantAliases={
   'pr franci':'Pr. Franci Tripodi',
   'pr. franci':'Pr. Franci Tripodi'
 };
+let parameterParticipants=[];
 function groupParticipants(days){
   const groups=new Map();
+  for(const raw of parameterParticipants){
+    const name=participantAliases[normalizedName(raw)]||String(raw).trim();
+    const key=normalizedName(name);
+    if(key&&!['pendiente','por completar','tu refugio'].includes(key))groups.set(key,{name,activities:[]});
+  }
   for(const day of days)for(const assignment of day.asignaciones||[]){
     const rawName=String(assignment.nombre||'').trim().replace(/\s+/g,' '),name=participantAliases[normalizedName(rawName)]||rawName,role=String(assignment.rol||'').trim();
     if(!name||!role||['actividad','anotaciones'].includes(role.toLowerCase())||['pendiente','por completar','tu refugio'].includes(normalizedName(name)))continue;
@@ -215,9 +221,11 @@ function showParticipant(){
   clearTimeout(closeParticipantTimer);
   copyFeedback.textContent='';copyFallback.hidden=true;participantText='';participantActivities.replaceChildren();
   const group=participantGroups.get(participantPicker.value);participantResult.hidden=!group;
+  copyActivities.hidden=!group||!group.activities.length;
   if(!group)return;
   const month=monthNames.get(selectedMonth);
   participantTitle.textContent=group.name+' · '+month;
+  if(!group.activities.length){participantActivities.append(el('li','','No tenés fechas asignadas este mes.'));return;}
   const lines=group.activities.map(activityLine);
   for(const line of lines)participantActivities.append(el('li','',line));
   participantText=group.name+' — '+month+'\n'+lines.map(line=>'• '+line).join('\n');
@@ -305,14 +313,24 @@ async function readSheetAgenda(monthKey){
   if(data.status==='error')throw Error('Mes no disponible en Sheets');
   return parseSheetAgenda(data.table,monthKey);
 }
+async function readParameterParticipants(){
+  const params=new URLSearchParams({sheet:'PARAMETROS',range:'B4:B999',headers:'0',tqx:'out:json',_:String(Date.now())});
+  const response=await fetch('https://docs.google.com/spreadsheets/d/'+SHEET_ID+'/gviz/tq?'+params,{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(20000)});
+  if(!response.ok)throw Error('No se pudieron consultar los participantes');
+  const raw=await response.text();
+  const data=JSON.parse(raw.slice(raw.indexOf('{'),raw.lastIndexOf('}')+1));
+  if(data.status==='error'||!Array.isArray(data.table?.rows))throw Error('Parámetros no disponibles');
+  return data.table.rows.map(row=>String(row.c?.[0]?.f??row.c?.[0]?.v??'').trim()).filter(Boolean);
+}
 let loadVersion=0;
 async function load(scrollToStart=false){
   const version=++loadVersion,monthKey=selectedMonth,shouldFocus=firstLoad;
   if(participantMonth!==monthKey)resetParticipants('Cargando participantes…');
   message.hidden=false;message.textContent='Cargando agenda…';
   try{
-    const data=await readSheetAgenda(monthKey);
+    const [data,names]=await Promise.all([readSheetAgenda(monthKey),readParameterParticipants()]);
     if(version!==loadVersion)return;
+    parameterParticipants=names;
     render(data.dias.map(d=>({...d,isoFecha:d.fecha,fecha:new Intl.DateTimeFormat('es-AR',{weekday:'long',day:'numeric',month:'long'}).format(new Date(d.fecha+'T12:00:00'))})));
     firstLoad=false;
     if(shouldFocus){updateStickyHeights();scrollToCurrentDay()}else if(scrollToStart){updateStickyHeights();events.firstElementChild?.scrollIntoView({behavior:'smooth',block:'start'})}
