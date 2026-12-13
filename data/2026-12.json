@@ -1,0 +1,379 @@
+{
+  "dias": [
+    {
+      "fecha": "2026-12-02",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "Rafael Aguilar",
+          "estado": "Informado"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "Pr Castellano",
+          "estado": "Confirmado"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-04",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "Rafael Aguilar",
+          "estado": "Confirmado"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "Lucas Alberto",
+          "estado": "Confirmado"
+        },
+        {
+          "rol": "Actividad",
+          "nombre": "Pastores en Ushuaia",
+          "estado": "Programado"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-05",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Actividad",
+          "nombre": "Club Biblico",
+          "estado": "Programado"
+        },
+        {
+          "rol": "Actividad",
+          "nombre": "Fam Prs. Rebrej Ausentes",
+          "estado": "Programado"
+        },
+        {
+          "rol": "Actividad",
+          "nombre": "Horita Feliz",
+          "estado": "Programado"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-06",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "Lucas Llancabure",
+          "estado": "Informado"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "Victor Barrera",
+          "estado": "Confirmado"
+        },
+        {
+          "rol": "Santa Cena",
+          "nombre": "Matrimonio Guemill",
+          "estado": "Confirmado"
+        },
+        {
+          "rol": "Ofrendas",
+          "nombre": "Oscar Martell",
+          "estado": "Informado"
+        },
+        {
+          "rol": "Anuncios",
+          "nombre": "Oscar Martell",
+          "estado": "Informado"
+        },
+        {
+          "rol": "Cierre",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Actividad",
+          "nombre": "Fam Prs. Rebrej Ausentes",
+          "estado": "Programado"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-09",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "Gina",
+          "estado": "Informado"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "Pr Beto Hevia",
+          "estado": "Confirmado"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-11",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "Marcos Alvarez",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "Lucas Alberto",
+          "estado": "Informado"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-12",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "",
+          "estado": "Pendiente"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-13",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "Montse Pradas",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Santa Cena",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Ofrendas",
+          "nombre": "Lucas Alberto",
+          "estado": "Informado"
+        },
+        {
+          "rol": "Anuncios",
+          "nombre": "Lucas Alberto",
+          "estado": "Informado"
+        },
+        {
+          "rol": "Cierre",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Actividad",
+          "nombre": "Culto de Navidad",
+          "estado": "Programado"
+        },
+        {
+          "rol": "Actividad",
+          "nombre": "Culto Unido TR",
+          "estado": "Programado"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-16",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "Eva Sotelo",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "Pr Carlos Naranjo",
+          "estado": "Confirmado"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-18",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "Rafael Aguilar",
+          "estado": "Informado"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "Lucas Alberto",
+          "estado": "Informado"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-19",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Actividad",
+          "nombre": "Navidad en la Plaza",
+          "estado": "Programado"
+        },
+        {
+          "rol": "Actividad",
+          "nombre": "Club Biblico",
+          "estado": "Programado"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-20",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "Montse Pradas",
+          "estado": "Informado"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "Oscar Martell",
+          "estado": "Informado"
+        },
+        {
+          "rol": "Ofrendas",
+          "nombre": "OCTAVIO",
+          "estado": "Informado"
+        },
+        {
+          "rol": "Anuncios",
+          "nombre": "OCTAVIO",
+          "estado": "Informado"
+        },
+        {
+          "rol": "Cierre",
+          "nombre": "",
+          "estado": "Pendiente"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-23",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "Gina",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "Alberto Sotelo",
+          "estado": "Informado"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-25",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "",
+          "estado": "Pendiente"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-26",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "",
+          "estado": "Pendiente"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-27",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "Lucas Llancabure",
+          "estado": "Informado"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "Pr. Juan Carlos",
+          "estado": "Confirmado"
+        },
+        {
+          "rol": "Santa Cena",
+          "nombre": "Matrimonio Martell",
+          "estado": "Confirmado"
+        },
+        {
+          "rol": "Ofrendas",
+          "nombre": "Lucas Alberto",
+          "estado": "Informado"
+        },
+        {
+          "rol": "Anuncios",
+          "nombre": "Lucas Alberto",
+          "estado": "Informado"
+        },
+        {
+          "rol": "Cierre",
+          "nombre": "",
+          "estado": "Pendiente"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-30",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "Montse Pradas",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "Martín Sanchez",
+          "estado": "Informado"
+        }
+      ]
+    }
+  ]
+}
