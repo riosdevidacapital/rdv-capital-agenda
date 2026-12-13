@@ -1,0 +1,394 @@
+{
+  "dias": [
+    {
+      "fecha": "2027-01-01",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Actividad",
+          "nombre": "Feriado Nacional",
+          "estado": "Programado"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-02",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "",
+          "estado": "Pendiente"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-03",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "Lucas Llancabure",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "Pra. Alejandra",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Santa Cena",
+          "nombre": "Matrimonio Parra",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Ofrendas",
+          "nombre": "Oscar Martell",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Anuncios",
+          "nombre": "Oscar Martell",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Cierre",
+          "nombre": "",
+          "estado": "Pendiente"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-06",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "Rafael Aguilar",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "Pr. Ramón Aquino",
+          "estado": "Confirmado"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-08",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "Marcos Alvarez",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "Mariela Vilca",
+          "estado": "Pendiente"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-09",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "",
+          "estado": "Pendiente"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-10",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "Montse Pradas",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "Pr. Juan Carlos",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Santa Cena",
+          "nombre": "Matrimonio Guemill",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Ofrendas",
+          "nombre": "Octavio Aldave",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Anuncios",
+          "nombre": "Octavio Aldave",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Cierre",
+          "nombre": "",
+          "estado": "Pendiente"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-13",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "Gina",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "Pr. Omar Bracamonte",
+          "estado": "Confirmado"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-15",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "",
+          "estado": "Pendiente"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-16",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "",
+          "estado": "Pendiente"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-17",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "Oscar Martell",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Santa Cena",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Ofrendas",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Anuncios",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Cierre",
+          "nombre": "",
+          "estado": "Pendiente"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-20",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "Sergio Antimonik",
+          "estado": "Confirmado"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-22",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "",
+          "estado": "Pendiente"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-23",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "",
+          "estado": "Pendiente"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-24",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "Montse Pradas",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Santa Cena",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Ofrendas",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Anuncios",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Cierre",
+          "nombre": "",
+          "estado": "Pendiente"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-27",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "Gina",
+          "estado": "Pendiente"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-29",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "",
+          "estado": "Pendiente"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-30",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "",
+          "estado": "Pendiente"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-31",
+      "asignaciones": [
+        {
+          "rol": "Dirige",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Predica",
+          "nombre": "Pr. Roberto Mastraccio",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Santa Cena",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Ofrendas",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Anuncios",
+          "nombre": "",
+          "estado": "Pendiente"
+        },
+        {
+          "rol": "Cierre",
+          "nombre": "",
+          "estado": "Pendiente"
+        }
+      ]
+    }
+  ]
+}
